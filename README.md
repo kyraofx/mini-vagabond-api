@@ -2,7 +2,7 @@
 
 A REST API for managing Vagabond character information from the board game Root, built with Python, FastAPI, and Pydantic.
 
-*Part of [MiniLab](https://github.com/kyraofx/mini-lab) — a collection of hands-on technical learning projects.*
+*Part of [Workshop](https://github.com/kyraofx/workshop) — a collection of hands-on technical learning projects.*
 
 **Category:** APIs & Integrations  
 **Learning Focus:** REST API Development  
@@ -109,8 +109,8 @@ This is an unofficial fan project and is not affiliated with Leder Games.
 
 ---
 
-### About MiniLab
+### About Workshop
 
-MiniLab is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
+Workshop is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
 
 Projects are intentionally limited in scope. They may be deployed, run locally, remain experimental, or be unfinished. They are not intended for production use or active maintenance.
