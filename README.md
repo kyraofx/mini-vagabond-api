@@ -1,12 +1,20 @@
 # Vagabond API
 
-A REST API for Root's Vagabond characters built with Python, FastAPI, and Pydantic. Creator Note: This is one of the mini projects to help me understand creating rest api using FastAPI.
+A REST API for managing Vagabond character information from the board game Root, built with Python, FastAPI, and Pydantic.
+
+*Part of [MiniLab](https://github.com/kyraofx/mini-lab) — a collection of hands-on technical learning projects.*
+
+**Category:** APIs & Integrations  
+**Learning Focus:** REST API Development  
+**Created:** November 2026  
+**Status:** Completed  
+**Availability:** Local Only
 
 ## Overview
 
-Vagabond API provides a structured interface for accessing and managing character information from the board game Root.
+Vagabond API was created to explore REST API development, HTTP methods, data validation, and backend application logic using FastAPI.
 
-Clients can retrieve character information, search by name, create custom characters, update existing records, and delete characters using standard HTTP requests.
+Clients can retrieve character information, search by name, create custom characters, update existing records, and delete characters through standard HTTP requests.
 
 ## Features
 
@@ -14,10 +22,10 @@ Clients can retrieve character information, search by name, create custom charac
 - Character search and filtering
 - Full CRUD operations
 - Path and query parameters
-- Pydantic data validation
+- Pydantic runtime data validation
 - Duplicate ID prevention
 - HTTP status codes and error handling
-- Automatically generated interactive API documentation
+- Interactive API documentation
 
 ## Technologies
 
@@ -25,7 +33,7 @@ Clients can retrieve character information, search by name, create custom charac
 - FastAPI
 - Pydantic
 - Uvicorn
-- JSON
+- HTTP and JSON
 - Swagger UI
 - Postman
 
@@ -49,7 +57,25 @@ Clients can retrieve character information, search by name, create custom charac
 | PATCH | `/characters/{character_id}` | Partially update a character |
 | DELETE | `/characters/{character_id}` | Delete a character |
 
-## Setup
+## Example Response
+
+```json
+{
+    "id": 8,
+    "name": "Harrier",
+    "ability": "Glide",
+    "description": "Travels directly to any clearing by exhausting a torch."
+}
+```
+
+## How to Run
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kyraofx/vagabond-api.git
+cd vagabond-api
+```
 
 Create and activate a virtual environment:
 
@@ -67,33 +93,24 @@ pip install -r requirements.txt
 Run the application:
 
 ```bash
-fastapi dev main.py
+uvicorn main:app --reload
 ```
 
-Access the API locally:
+### Local Endpoints
 
-- API: http://127.0.0.1:8000/characters
-- Swagger UI: http://127.0.0.1:8000/docs
+- [API — All Characters](http://127.0.0.1:8000/characters)
+- [Swagger UI — Interactive API Documentation](http://127.0.0.1:8000/docs)
 
-## Example Response
+## Testing & Results
 
-```json
-{
-    "id": 8,
-    "name": "Harrier",
-    "ability": "Glide",
-    "description": "Travels directly to any clearing by exhausting a torch."
-}
-```
-
-## Project Status
-
-Completed local mini-project demonstrating REST API development, data validation, CRUD operations, and API testing with Swagger UI and Postman.
-
-## Note
-
-This project is intended for educational and portfolio purposes. The API is not publicly hosted or deployed and is designed to run locally.
-
-Data is stored in memory, meaning all changes reset when the server restarts.
+The API was manually tested using Swagger UI and Postman, covering character retrieval, search, CRUD operations, duplicate ID prevention, and invalid request handling.
 
 This is an unofficial fan project and is not affiliated with Leder Games.
+
+---
+
+### About MiniLab
+
+MiniLab is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
+
+Projects are intentionally limited in scope. They may be deployed, run locally, remain experimental, or be unfinished. They are not intended for production use or active maintenance.
