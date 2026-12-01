@@ -73,8 +73,8 @@ Clients can retrieve character information, search by name, create custom charac
 Clone the repository:
 
 ```bash
-git clone https://github.com/kyraofx/vagabond-api.git
-cd vagabond-api
+git clone https://github.com/kyraofx/mini-vagabond-api.git
+cd mini-vagabond-api
 ```
 
 Create and activate a virtual environment:
